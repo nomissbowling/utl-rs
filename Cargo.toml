@@ -1,0 +1,39 @@
+[package]
+name = "utl"
+version = "0.0.1" # change with html_root_url in lib.rs
+edition = "2024"
+authors = ["nomissbowling <nomissbowling@yahoo.co.jp>"]
+
+description = "utl"
+keywords = ["env", "mime", "guess", "infer", "splitext"]
+categories = ["command-line-utilities", "development-tools", "external-ffi-bindings"]
+license = "MIT"
+
+documentation = "https://docs.rs/utl/"
+homepage = "https://crates.io/crates/utl"
+repository = "https://github.com/nomissbowling/utl-rs"
+
+readme = "README.md"
+
+#build = "build.rs"
+
+[lib]
+name = "utl"
+
+[dependencies]
+mime_guess = { version = "=2.0.5" }
+
+thiserror = { version = "=2.0.20" }
+anyhow = { version = "=1.0.104" }
+
+[package.metadata.docs.rs]
+rustc-args = ["--cfg", "docsrs"]
+# all-features = false
+# no-default-features = true
+# features = ["python", "pyo3/abi3-py314"]
+# features = ["pyo3/abi3-py314"]
+# targets = ["x86_64-unknown-linux-gnu"]
+
+### test before cargo publish
+# PYO3_NO_PYTHON=1
+# RUSTDOCFLAGS="--cfg docsrs" cargo +nightly doc --no-deps --all-features
