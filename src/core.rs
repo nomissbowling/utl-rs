@@ -5,6 +5,14 @@ use std::path::{Path, PathBuf};
 use std::{result::Result, error::Error, env::VarError};
 
 use mime_guess;
+// use asciiz::u8z::U8zBuf; // use in macro
+
+/// macro i8zp! unsafe
+#[macro_export]
+macro_rules! i8zp {
+  ($s: expr) => { asciiz::u8z::U8zBuf::from_u8array($s.as_bytes()).as_i8p() };
+}
+// pub use i8zp
 
 /// guess_type
 pub fn guess_type(src: &str) -> String {

@@ -1,4 +1,4 @@
-#![doc(html_root_url = "https://docs.rs/utl/0.0.1")]
+#![doc(html_root_url = "https://docs.rs/utl/0.0.2")]
 //! utl
 //!
 //! Cargo test with [-- --nocapture] or with [-- --show-output]
